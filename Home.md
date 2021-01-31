@@ -1,0 +1,1 @@
+Township is a cooperative protection plugin for Sponge platform Minecraft servers.
